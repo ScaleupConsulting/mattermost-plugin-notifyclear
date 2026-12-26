@@ -1,0 +1,18 @@
+bin/
+dist/
+node_modules/
+webapp/dist/
+.browser-profile/
+coverage/
+coverage.txt
+
+# Mac
+.DS_Store
+
+# Jetbrains
+.idea/
+
+# VS Code
+.vscode
+
+webapp/junit.xml

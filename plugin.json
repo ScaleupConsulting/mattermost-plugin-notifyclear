@@ -1,0 +1,10 @@
+{
+    "id": "com.scaleupconsulting.notifyclear",
+    "name": "Notification Clear",
+    "description": "Closes browser desktop notifications once their channel or thread has been read, on any device.",
+    "version": "0.1.0",
+    "min_server_version": "12.0.0",
+    "webapp": {
+        "bundle_path": "webapp/dist/main.js"
+    }
+}
